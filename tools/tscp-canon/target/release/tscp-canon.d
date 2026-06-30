@@ -1,0 +1,1 @@
+/data/data/com.termux/files/home/downloads/tscp-canon/tools/tscp-canon/target/release/tscp-canon: /data/data/com.termux/files/home/downloads/tscp-canon/tools/tscp-canon/src/canonical.rs /data/data/com.termux/files/home/downloads/tscp-canon/tools/tscp-canon/src/hash.rs /data/data/com.termux/files/home/downloads/tscp-canon/tools/tscp-canon/src/main.rs
